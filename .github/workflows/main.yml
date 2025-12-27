@@ -1,0 +1,29 @@
+————————————————————————————————————
+               TROJAN
+————————————————————————————————————
+Remarks      : natanvpn
+CITY         : Cangkuang
+ISP          : PT Cloud Hosting Indonesia
+Domain       : natanvpn2.oncom.web.id
+Port         : 443,8443
+Port any     : 2052,2053,8880
+Key          : natanvpn25
+Network      : ws,grpc,upgrade
+Path ws      : /trojan
+serviceName  : trojan
+Path upgrade : /uptrojan
+————————————————————————————————————
+           TROJAN WS TLS
+————————————————————————————————————
+trojan://natanvpn25@natanvpn2.oncom.web.id:443?path=/trojan&security=tls&host=natanvpn2.oncom.web.id&type=ws&sni=natanvpn2.oncom.web.id#natanvpn
+————————————————————————————————————
+            TROJAN GRPC
+————————————————————————————————————
+trojan://natanvpn25@natanvpn2.oncom.web.id:443?mode=gun&security=tls&type=grpc&serviceName=trojan&sni=natanvpn2.oncom.web.id#natanvpn
+————————————————————————————————————
+         TROJAN Upgrade TLS
+————————————————————————————————————
+trojan://natanvpn25@natanvpn2.oncom.web.id:443?path=/uptrojan&security=tls&host=natanvpn2.oncom.web.id&type=httpupgrade&sni=natanvpn2.oncom.web.id#natanvpn
+————————————————————————————————————
+Expired On  : 2026-01-01
+————————————————————————————————————
